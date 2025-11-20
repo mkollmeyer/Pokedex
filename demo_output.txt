@@ -1,0 +1,66 @@
+1. Search for pokemon.
+2. Search for items.
+3. Search for moves.
+What do you want to search for? 1
+What term do you want to search for? charmander
+Pokemon name: charmander
+Pokemon height: 6
+Pokemon weight: 85
+Types:
+fire
+Abilities:
+blaze
+solar-power
+1. Search for pokemon.
+2. Search for items.
+3. Search for moves.
+What do you want to search for? 2
+What term do you want to search for? poke-ball
+Item name: poke-ball
+Category: standard-balls
+Effect:
+Used in battle
+:   Attempts to catch a wild Pokémon, using a catch rate of 1×.
+
+    If used in a trainer battle, nothing happens and the ball is lost.
+Attributes:
+countable
+consumable
+usable-in-battle
+holdable
+1. Search for pokemon.
+2. Search for items.
+3. Search for moves.
+What do you want to search for? 3
+What term do you want to search for? pound
+Name: pound
+Accuracy: 100
+Effect:
+Inflicts regular damage.
+1. Search for pokemon.
+2. Search for items.
+3. Search for moves.
+What do you want to search for? 1
+What term do you want to search for? foo
+Pokemon is not in pokedex
+1. Search for pokemon.
+2. Search for items.
+3. Search for moves.
+What do you want to search for?  2
+What term do you want to search for? bar
+Item is not in pokedex
+1. Search for pokemon.
+2. Search for items.
+3. Search for moves.
+What do you want to search for? 3
+What term do you want to search for? foobar
+Move is not in pokedex
+1. Search for pokemon.
+2. Search for items.
+3. Search for moves.
+What do you want to search for? 4
+Please enter a valid query (1, 2, or 3). 
+1. Search for pokemon.
+2. Search for items.
+3. Search for moves.
+What do you want to search for?

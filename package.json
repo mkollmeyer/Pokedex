@@ -1,0 +1,9 @@
+{
+	"name": "pokedex",
+	"private": true,
+	"version": "1.0.0",
+	
+	"devDependencies": {
+		"javascript": "^22.14.0"
+	}
+}
